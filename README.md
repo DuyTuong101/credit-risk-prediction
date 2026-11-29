@@ -222,7 +222,7 @@ This is a group project for the Machine Learning course at Ho Chi Minh City Univ
 |---|---:|---|---|
 | Do Viet Duy Tuong | 2353302 | tuong.do10012005@hcmut.edu.vn | Project integration, pipeline and feature extraction, experiments and analysis, report preparation, and repository organization |
 | Ngo Gia Bao | 2352094 | bao.ngogiabao1608@hcmut.edu.vn | Exploratory data analysis and data processing |
-| Tran Doan Binh An | 2352017 | **To be added** | Model training and evaluation |
+| Tran Doan Binh An | 2352017 | an.tran3008@hcmut.edu.vn | Model training and evaluation |
 
 **Advisor:** Truong Vinh Lan
 
